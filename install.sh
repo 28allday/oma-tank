@@ -8,7 +8,7 @@ set -euo pipefail
 GAME_NAME="oma-tank"
 DISPLAY_NAME="OMA-TANK"
 COMMENT="First-person wireframe tank combat with Omarchy theme integration"
-REPO_URL="https://git.no-signal.uk/nosignal/oma-tank.git"
+REPO_URL="https://github.com/28allday/oma-tank.git"
 
 INSTALL_DIR="$HOME/.local/share/$GAME_NAME"
 DESKTOP_FILE="$HOME/.local/share/applications/$GAME_NAME.desktop"
@@ -110,7 +110,7 @@ mkdir -p "$HOME/.local/bin"
 cat > "$UNINSTALL_BIN" << 'UNINSTALL'
 #!/bin/bash
 # Uninstall OMA-TANK
-SCRIPT_URL="https://git.no-signal.uk/nosignal/oma-tank/raw/branch/master/install.sh"
+SCRIPT_URL="https://raw.githubusercontent.com/28allday/oma-tank/master/install.sh"
 curl -sL "$SCRIPT_URL" | bash -s uninstall 2>/dev/null || bash "$HOME/.local/share/oma-tank/install.sh" uninstall 2>/dev/null || {
     rm -f "$HOME/.local/share/applications/oma-tank.desktop"
     rm -rf "$HOME/.local/share/oma-tank"

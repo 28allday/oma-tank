@@ -9,7 +9,7 @@ Vertex models are traced directly from the publicly-archived 1980 arcade ROM (ve
 ## Install
 
 ```bash
-curl -sL https://git.no-signal.uk/nosignal/oma-tank/raw/branch/master/install.sh | bash
+curl -sL https://raw.githubusercontent.com/28allday/oma-tank/master/install.sh | bash
 ```
 
 ## Uninstall
